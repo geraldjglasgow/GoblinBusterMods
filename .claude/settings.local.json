@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls:*)",
+      "Bash(find:*)",
+      "Bash(cat:*)",
+      "Bash(dotnet restore:*)",
+      "Bash(dotnet build:*)",
+      "Bash(where ilspycmd:*)",
+      "Bash(where:*)",
+      "Bash(dotnet tool:*)",
+      "Bash(ilspycmd:*)",
+      "Bash(mkdir:*)"
+    ]
+  }
+}
