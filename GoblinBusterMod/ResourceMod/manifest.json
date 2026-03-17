@@ -1,0 +1,9 @@
+{
+    "name": "ResourceMod",
+    "version_number": "1.0.0",
+    "website_url": "",
+    "description": "Resource cheat mod for Goblin Buster. Allows adding resources directly via an in-game menu.",
+    "dependencies": [
+        "BepInEx-BepInExPack-5.4.2100"
+    ]
+}

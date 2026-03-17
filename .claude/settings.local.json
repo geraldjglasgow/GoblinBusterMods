@@ -10,7 +10,9 @@
       "Bash(where:*)",
       "Bash(dotnet tool:*)",
       "Bash(ilspycmd:*)",
-      "Bash(mkdir:*)"
+      "Bash(mkdir:*)",
+      "Bash(python -c \"from PIL import Image; print\\(''Pillow available''\\)\")",
+      "Bash(python -c \":*)"
     ]
   }
 }

@@ -1,0 +1,9 @@
+{
+    "name": "QoLMod",
+    "version_number": "1.0.0",
+    "website_url": "",
+    "description": "Quality of Life mod for Goblin Buster. Includes instant spawn, auto-start wave, and speed control.",
+    "dependencies": [
+        "BepInEx-BepInExPack-5.4.2100"
+    ]
+}
